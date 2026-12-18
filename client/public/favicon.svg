@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CampusCrate">
+  <rect width="64" height="64" rx="16" fill="#1f5a45" />
+  <path d="M32 15 50 24.5v17L32 51 14 41.5v-17z" fill="none" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" />
+  <path d="M14 24.5 32 34l18-9.5M32 34v17" fill="none" stroke="#fffdf8" stroke-width="4" stroke-linejoin="round" />
+  <circle cx="47" cy="18" r="6.5" fill="#e7a33c" stroke="#1f5a45" stroke-width="3" />
+</svg>
